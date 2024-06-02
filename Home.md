@@ -6,7 +6,7 @@
 
 ### 1. Descargar el instalador.
 
-a. Nos dirigimos a este enlace: https://www.mongodb.com/try/download/community-kubernetes-operator .
+a. Nos dirigimos a este [enlace.](https://www.mongodb.com/try/download/community-kubernetes-operator) .
 
 b. En el apartado de la versión se selecciona la versión que queremos descargar, en mi caso es la versión 7.0.11.
 
@@ -71,7 +71,7 @@ MongoDB Compass es una interfaz gráfica de usuario (GUI) oficial proporcionada 
 
 ### 4. Instalar mongosh.
 
-a. Ingrasamos al siguiente link: https://www.mongodb.com/try/download/shell
+a. Ingrasamos al siguiente [enlace.](https://www.mongodb.com/try/download/shell)
 
 b. Elegimos la versión, sistema operativo y paquete (msi).
 
@@ -89,7 +89,7 @@ d. Seleccionamos donde queremos instalarlo.
 ***
 ### 5. Instalar MongoDB Command Line Database Tools.
 
-a. Ingresar al enlace: https://www.mongodb.com/try/download/database-tools .
+a. Ingresar al siguiente [enlace.](https://www.mongodb.com/try/download/database-tools)
 
 b. Ejecutamos el .msi
 
@@ -134,3 +134,7 @@ Despúes ejecutar el comando de "mongosh" en una terminal nueva sin cerrar la te
 ### 7. Bibliografía.
 * https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-windows/
 * https://medium.com/@sergio-rodram-swe/instalando-mongo-db-en-windows-1e958cec12f3
+* https://stackoverflow.com/questions/21448268/how-to-set-mongod-dbpath
+* https://www.mongodb.com/try/download/community-kubernetes-operator
+* https://www.mongodb.com/try/download/shell
+* https://www.mongodb.com/try/download/database-tools .
