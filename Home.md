@@ -2,9 +2,9 @@
 
 # PLATAFORMAS WEB
 
-## Proceso de instalación de MongoDB
+# Proceso de instalación de MongoDB
 
-### 1. Descargar el instalador.
+## 1. Descargar el instalador.
 
 a. Nos dirigimos a este [enlace.](https://www.mongodb.com/try/download/community-kubernetes-operator) .
 
@@ -21,7 +21,7 @@ e. Click en Download.
 ***
 
 
-### 2. Ejecutar el instalador MSI de mongoDB.
+## 2. Ejecutar el instalador MSI de mongoDB.
 
 a. Ir al directorio donde se descargo el ejecutador MSI.
 
@@ -32,7 +32,7 @@ b. Doble click sobre el ejecutador para comenzar con los pasos de instalación.
 ***
 
 
-### 3. Proceder a configurar el instalador.
+## 3. Proceder a configurar el instalador.
 
 **a. Elegir tipo de instalación:**
 
@@ -69,7 +69,7 @@ MongoDB Compass es una interfaz gráfica de usuario (GUI) oficial proporcionada 
 ***
 
 
-### 4. Instalar mongosh.
+## 4. Instalar mongosh.
 
 a. Ingrasamos al siguiente [enlace.](https://www.mongodb.com/try/download/shell)
 
@@ -87,7 +87,7 @@ d. Seleccionamos donde queremos instalarlo.
 
 
 ***
-### 5. Instalar MongoDB Command Line Database Tools.
+## 5. Instalar MongoDB Command Line Database Tools.
 
 a. Ingresar al siguiente [enlace.](https://www.mongodb.com/try/download/database-tools)
 
@@ -97,7 +97,7 @@ c. Seguimos con la instalación, no es necesario seguir pasos ya que es todo lin
 
 ***
 
-### 6. Variables de entorno.
+## 6. Variables de entorno.
 
 Agregar las variables de entorno en MongoDB ofrecen una forma centralizada y flexible de gestionar la configuración, lo que optimiza el rendimiento y la seguridad de la base de datos.
 
@@ -131,7 +131,7 @@ Despúes ejecutar el comando de "mongosh" en una terminal nueva sin cerrar la te
 
 ***
 
-### 7. Bibliografía.
+## 7. Bibliografía.
 * https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-windows/
 * https://medium.com/@sergio-rodram-swe/instalando-mongo-db-en-windows-1e958cec12f3
 * https://stackoverflow.com/questions/21448268/how-to-set-mongod-dbpath
