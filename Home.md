@@ -60,8 +60,77 @@ MongoDB Compass es una interfaz gráfica de usuario (GUI) oficial proporcionada 
 
 ![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/99453346-7ca3-4c21-834d-958568ee5589)
 
-d. Le damos al botón de install.
+**d. Le damos al botón de install.**
 
 ![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/23392cea-93f2-43c2-b81d-d0ee18b222d1)
 
 ![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/869425da-58ce-40c0-bbab-18c199b5455e)
+
+***
+
+
+### 4. Instalar mongosh.
+
+a. Ingrasamos al siguiente link: https://www.mongodb.com/try/download/shell
+
+b. Elegimos la versión, sistema operativo y paquete (msi).
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/0ef6c031-b0ae-413b-80c5-38e97f0ffdd1)
+
+c. Ejecutar el .msi
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/89e234c2-9fce-4c4c-8169-9292de4313f6)
+
+d. Seleccionamos donde queremos instalarlo.
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/b7de902f-9e3e-42fe-b4ca-c002ed6a838e)
+
+
+***
+### 5. Instalar MongoDB Command Line Database Tools.
+
+a. Ingresar al enlace: https://www.mongodb.com/try/download/database-tools .
+
+b. Ejecutamos el .msi
+
+c. Seguimos con la instalación, no es necesario seguir pasos ya que es todo lineal, no se necesita configurar ni seleccionar nada.
+
+***
+
+### 6. Variables de entorno.
+
+Agregar las variables de entorno en MongoDB ofrecen una forma centralizada y flexible de gestionar la configuración, lo que optimiza el rendimiento y la seguridad de la base de datos.
+
+1. Vamos a variables de entorno.
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/9e312ede-11ff-48d5-a987-134e080cfdce)
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/84ad84b5-61cb-467f-82f2-9de36171e191)
+
+2. Buscamos el “path”, damos en editar y aregamos las rutas de donde están mongoDB y mongosh.
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/2e9871e6-f629-4fe1-8005-1335ceb42487)
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/44d931bc-af28-4826-9640-fa8580048b57)
+
+3. Verficar si el path se añadió correctamente
+* Si la instalación fue correcta y las variables de entorno fueron asignadas correctamente podremos acceder a un cmd y probar el comando “mongod” y “mongosh” como se muestra a continuación.
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/003259f9-6a70-4fb8-ac17-a22611188d1d)
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/714f45c2-ec63-4341-bc70-da1950dc80c2)
+
+En caso de que ni "mongod" ni "mongosh" no se ejcuten correctamente (como en las 2 capturas anteriores), entonces se debe utilizar el comando (mongod --dbpat "tu-ruta"), en la ruta crear o especificar en que carpeta se almacenara los datos de mongoDB, en mi caso se vería algo así
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/396a85e0-6cf7-4891-abc4-4c0b3fe16c35)
+
+Despúes ejecutar el comando de "mongosh" en una terminal nueva sin cerrar la terminal de (mongod --dbpat "tu-ruta"), y deberá quedar algo así.
+
+![image](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-JoseUrdiales/assets/49536509/aac48281-4558-4c7d-984b-7e6cc9be4eae)
+
+
+***
+
+### 7. Bibliografía.
+* https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-windows/
+* https://medium.com/@sergio-rodram-swe/instalando-mongo-db-en-windows-1e958cec12f3
